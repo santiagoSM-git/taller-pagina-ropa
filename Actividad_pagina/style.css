@@ -1,0 +1,159 @@
+
+body{
+    background-color: #000;
+}
+.navbar {
+  padding: 2rem;
+  background-color: #f5f6f7;
+}
+
+.navbar-collapse {
+  align-items: center;
+  justify-content: space-between;  
+}
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;}
+  .seccion-oscura {
+  color: white;
+  background-color: #000000;
+}
+
+.seccion-clara {
+  color: rgb(224, 214, 214);
+  background-color: white;
+}
+
+.seccion-titulo {
+  font-size: 2rem;
+  padding: 15px 0;
+  background-color: #000;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.sobre-mi .contenedor {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.sobre-mi-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.sobre-mi-flex img {
+  width: 40%;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  object-fit: cover;
+}
+
+.sobre-mi-flex .texto {
+  width: 55%;
+}
+
+.sobre-mi-flex h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #00bfa6;
+}
+
+.sobre-mi-flex p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #ddd;
+}
+.card:hover {
+    box-shadow: 0 8px 24px rgba(0,0,0,0.18), 0 1.5px 6px rgba(169,15,207,0.15);
+    transform: translateY(-6px) scale(1.03);
+    transition: box-shadow 0.3s, transform 0.3s;
+    border-color: #0b1797;
+}
+.img-4{
+    height: 90%;
+}
+.img-5{
+    height:224px;
+    width: 225px;
+}
+.img-6{
+    height:224px;
+    width: 225px;
+}
+.testimonio-imagen {
+  height: 150px;
+  width: 150px;
+  margin: 10px 10px 20px 10px;
+}
+
+.testimonio-texto {
+  max-width: 70%;
+  font-size: 20px;
+  text-align: center;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.testimonio-info {
+  font-weight: bold;
+  text-align: center;
+}
+
+.testimonio-info p {
+  margin-bottom: 0;
+}
+
+.testimonio-footer .cliente {
+  font-size: 1.2rem;
+}
+
+.testimonio-info .cargo {
+  font-size: 0.9rem;
+  color: #656060;
+}
+@media screen and (max-width: 400px) {
+  .overlay p {
+    font-size: 18px;
+  }
+
+  .overlay i {
+    font-size: 40px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .navbar-brand {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .testimonio-imagen {
+    height: 120px;
+    width: 120px;
+  }
+
+  .testimonio-texto {
+    font-size: 18px;
+  }
+}
+
+@media screen and (min-width: 700px) {
+  .hero-inferior-imagen {
+    max-width: 600px;
+  }
+}
+
+
+
+
+
+
+
+
+  
